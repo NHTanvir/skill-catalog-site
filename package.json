@@ -1,0 +1,45 @@
+{
+  "name": "skill-catalog-site",
+  "version": "0.1.0",
+  "description": "Build a fast, static, searchable catalog site from any Agent Skills repositories.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "keywords": [
+    "agent-skills",
+    "skill-md",
+    "catalog",
+    "static-site-generator",
+    "github-pages"
+  ],
+  "bin": {
+    "skill-catalog-site": "lib/cli.js"
+  },
+  "files": [
+    "lib",
+    "web",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "format": "biome check --write .",
+    "check": "biome check . && tsc --noEmit && vitest run",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "yaml": ">=2.9 <3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "tsup": "9.0.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
