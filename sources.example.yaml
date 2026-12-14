@@ -1,0 +1,8 @@
+title: Acme skills
+base_url: https://skills.example.com        # optional, used for sitemap.xml
+sources:
+  - repo: anthropics/skills
+    glob: skills/*/SKILL.md
+  - repo: acme/internal-skills               # private: set GITHUB_TOKEN
+    ref: main
+    glob: "**/SKILL.md"
