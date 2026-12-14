@@ -1,0 +1,17 @@
+{
+  "formatter": { "indentStyle": "space", "indentWidth": 2, "lineWidth": 100 },
+  "files": {
+    "includes": [
+      "src/**",
+      "tests/*.ts",
+      "web/*.js",
+      "web/*.css",
+      "*.json",
+      "*.ts",
+      "!lib",
+      "!node_modules",
+      "!tests/fixtures"
+    ]
+  },
+  "linter": { "rules": { "preset": "recommended" } }
+}
